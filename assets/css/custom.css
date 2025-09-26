@@ -1,0 +1,142 @@
+/* === Global === */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* === Sidebar Hover === */
+.sidebar-dark-primary .nav-sidebar .nav-item:hover > .nav-link {
+  background-color: #007bff !important;
+  color: #fff !important;
+}
+.sidebar-dark-primary .nav-sidebar .nav-item:hover > .nav-link i {
+  color: #fff !important;
+}
+
+/* === Footer === */
+.main-footer {
+  background-color: #212529;
+  color: #adb5bd;
+  padding: 15px;
+  text-align: center;
+  font-size: 14px;
+  border-top: 1px solid #444;
+}
+.main-footer a {
+  color: #6c757d;
+  text-decoration: none;
+}
+.main-footer a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* === Brand Logo === */
+.brand-link {
+  display: flex;
+  align-items: center;
+}
+.brand-link .brand-image {
+  border-radius: 50%;
+  margin-right: 10px;
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  box-shadow: 0 0 5px rgba(0,0,0,0.3);
+}
+
+/* === Table Styling === */
+.table-dark th,
+.table-dark td {
+  vertical-align: middle;
+}
+
+/* === Card Titles === */
+.card-title {
+  font-weight: 500;
+}
+
+/* === Custom Buttons === */
+.btn-custom {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+}
+.btn-custom:hover {
+  background-color: #0056b3;
+  color: #fff;
+}
+
+/* === Content Padding === */
+.content-wrapper {
+  padding-bottom: 60px; /* ensure footer doesn't overlap */
+}
+
+.btn-edit, .btn-delete {
+  transition: all 0.3s ease;
+}
+
+.btn-edit:hover {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+.btn-delete:hover {
+  background-color: #dc3545;
+  color: #fff;
+}
+.form-control {
+  border: 1px solid #666;
+  background-color: #2a2a2a;
+  color: white;
+}
+/* DataTables Dark Theme Compatibility */
+.dataTables_wrapper .dataTables_filter input,
+.dataTables_wrapper .dataTables_length select {
+  background-color: #343a40;
+  color: #fff;
+  border: 1px solid #6c757d;
+}
+
+.dataTables_wrapper .dataTables_info,
+.dataTables_wrapper .dataTables_paginate {
+  color: #fff;
+}
+
+table.dataTable thead {
+  background-color: #212529;
+  color: #fff;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+  color: #fff !important;
+  background: transparent;
+  border: none;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current {
+  color: #fff !important;
+  background-color: #007bff !important;
+  border-radius: 4px;
+}
+.dataTables_filter {
+  float: none !important;
+  text-align: left !important;
+  margin: 0 0 10px 0 !important;
+  display: flex !important;
+  justify-content: flex-start !important;
+}
+
+#searchBox::placeholder {
+  color: #aaa;
+  font-style: italic;
+}
+
+
+.dataTables_wrapper .dataTables_filter {
+  display: flex !important;
+  justify-content: flex-start !important;
+  margin-left: 0 !important;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
